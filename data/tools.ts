@@ -1,0 +1,255 @@
+export type Tool = {
+  name: string;
+  description: string;
+  slug: string;
+  category: string;
+};
+
+export const tools: Tool[] = [
+  {
+    name: "JSON Formatter",
+    description: "Format JSON instantly.",
+    slug: "json-formatter",
+    category: "Developer Tools",
+  },
+  {
+    name: "Password Generator",
+    description: "Generate a secure random password instantly.",
+    slug: "password-generator",
+    category: "Generators",
+  },
+  {
+    name: "Base64 Encoder / Decoder",
+    description: "Encode and decode Base64 text.",
+    slug: "base64",
+    category: "Developer Tools",
+  },
+  {
+    name: "Text Case Converter",
+    description: "Convert text to upper or lower case.",
+    slug: "text-case",
+    category: "Text Tools",
+  },
+  {
+    name: "QR Generator",
+    description: "Generate QR codes instantly.",
+    slug: "qr-generator",
+    category: "Utilities",
+  },
+  {
+    name: "Word Counter",
+    description: "Count words and characters in text instantly.",
+    slug: "word-counter",
+    category: "Counters",
+  },
+  {
+    name: "Character Counter",
+    description: "Count characters in text instantly.",
+    slug: "character-counter",
+    category: "Counters",
+  },
+  {
+    name: "Random Number Generator",
+    description: "Generate random numbers instantly.",
+    slug: "random-number",
+    category: "Generators",
+  },
+  {
+    name: "Slug Generator",
+    description: "Generate SEO-friendly URL slugs.",
+    slug: "slug-generator",
+    category: "Utilities",
+  },
+  {
+    name: "URL Encoder",
+    description: "Encode URLs for safe usage.",
+    slug: "url-encoder",
+    category: "Developer Tools",
+  },
+  {
+    name: "URL Decoder",
+    description: "Decode encoded URLs.",
+    slug: "url-decoder",
+    category: "Developer Tools",
+  },
+  {
+    name: "UUID Generator",
+    description: "Generate random UUIDs instantly.",
+    slug: "uuid-generator",
+    category: "Developer Tools",
+  },
+  {
+    name: "Timestamp Converter",
+    description: "Convert Unix timestamps to readable dates.",
+    slug: "timestamp-converter",
+    category: "Utilities",
+  },
+  {
+    name: "Color Converter",
+    description: "Convert HEX and RGB colors.",
+    slug: "color-converter",
+    category: "Utilities",
+  },
+  {
+    name: "Markdown Preview",
+    description: "Preview Markdown instantly.",
+    slug: "markdown-preview",
+    category: "Developer Tools",
+  },
+  {
+    name: "Text Diff Checker",
+    description: "Compare two texts and see differences.",
+    slug: "text-diff",
+    category: "Developer Tools",
+  },
+  {
+    name: "Reverse Text",
+    description: "Reverse any text instantly.",
+    slug: "reverse-text",
+    category: "Text Tools",
+  },
+  {
+    name: "Uppercase Converter",
+    description: "Convert text to uppercase instantly.",
+    slug: "uppercase-converter",
+    category: "Text Tools",
+  },
+  {
+    name: "Lowercase Converter",
+    description: "Convert text to lowercase instantly.",
+    slug: "lowercase-converter",
+    category: "Text Tools",
+  },
+  {
+    name: "Remove Extra Spaces",
+    description: "Remove extra spaces from text.",
+    slug: "remove-extra-spaces",
+    category: "Text Tools",
+  },
+  {
+    name: "Capitalize Text",
+    description: "Capitalize words in text instantly.",
+    slug: "capitalize-text",
+    category: "Text Tools",
+  },
+  {
+    name: "Line Counter",
+    description: "Count lines in text instantly.",
+    slug: "line-counter",
+    category: "Counters",
+  },
+  {
+    name: "Sentence Counter",
+    description: "Count sentences in text instantly.",
+    slug: "sentence-counter",
+    category: "Counters",
+  },
+  {
+    name: "Paragraph Counter",
+    description: "Count paragraphs in text instantly.",
+    slug: "paragraph-counter",
+    category: "Counters",
+  },
+  {
+    name: "Reading Time Estimator",
+    description: "Estimate reading time for any text.",
+    slug: "reading-time-estimator",
+    category: "Counters",
+  },
+  {
+    name: "Remove Line Breaks",
+    description: "Remove line breaks from text.",
+    slug: "remove-line-breaks",
+    category: "Text Cleaning",
+  },
+  {
+    name: "Remove Empty Lines",
+    description: "Remove empty lines from text instantly.",
+    slug: "remove-empty-lines",
+    category: "Text Cleaning",
+  },
+  {
+    name: "Duplicate Line Remover",
+    description: "Remove duplicate lines from text.",
+    slug: "duplicate-line-remover",
+    category: "Text Cleaning",
+  },
+  {
+    name: "Line Numbering",
+    description: "Add numbers to each line.",
+    slug: "line-numbering",
+    category: "Text Cleaning",
+  },
+  {
+    name: "Sort Lines",
+    description: "Sort lines alphabetically.",
+    slug: "sort-lines",
+    category: "Text Cleaning",
+  },
+  {
+    name: "Randomize Lines",
+    description: "Shuffle lines randomly.",
+    slug: "randomize-lines",
+    category: "Text Cleaning",
+  },
+  {
+    name: "CSV to JSON",
+    description: "Convert CSV data to JSON.",
+    slug: "csv-to-json",
+    category: "Developer Tools",
+  },
+  {
+    name: "JSON to CSV",
+    description: "Convert JSON data to CSV.",
+    slug: "json-to-csv",
+    category: "Developer Tools",
+  },
+  {
+    name: "HEX to RGB",
+    description: "Convert HEX color to RGB.",
+    slug: "hex-to-rgb",
+    category: "Utilities",
+  },
+  {
+    name: "RGB to HEX",
+    description: "Convert RGB color to HEX.",
+    slug: "rgb-to-hex",
+    category: "Utilities",
+  },
+  {
+    name: "HTML Escape",
+    description: "Escape HTML characters.",
+    slug: "html-escape",
+    category: "Utilities",
+  },
+  {
+    name: "HTML Unescape",
+    description: "Unescape HTML characters.",
+    slug: "html-unescape",
+    category: "Utilities",
+  },
+  {
+    name: "Lorem Ipsum Generator",
+    description: "Generate placeholder text instantly.",
+    slug: "lorem-ipsum-generator",
+    category: "Generators",
+  },
+  {
+    name: "Username Generator",
+    description: "Generate random usernames instantly.",
+    slug: "username-generator",
+    category: "Generators",
+  },
+  {
+    name: "Number List Generator",
+    description: "Generate lists of numbers instantly.",
+    slug: "number-list-generator",
+    category: "Generators",
+  },
+  {
+    name: "Advanced Password Generator",
+    description: "Generate strong secure passwords.",
+    slug: "advanced-password-generator",
+    category: "Generators",
+  },
+];
